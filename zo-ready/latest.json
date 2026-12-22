@@ -1,0 +1,9 @@
+{
+  "version": "1.2.0",
+  "url": "https://zoom-out.co.il/zo-ready/",
+  "url_en": "https://zoom-out.co.il/zo-ready/en/",
+  "dmg": "https://github.com/moshiktzabary-del/zo-mix-downloads/releases/download/zo-ready/ZO-Ready.zip",
+  "sha256": "56b2b9d5cc67d4ff12bc44513c9de630e54648add4c8de74255503b7674a1e74",
+  "notes": "First public version: one press before the show.",
+  "notes_he": "גרסה ציבורית ראשונה: לחיצה אחת לפני ההופעה."
+}
