@@ -1,9 +1,9 @@
 {
-  "version": "1.2.1",
+  "version": "1.2.2",
   "url": "https://zoom-out.co.il/zo-ready/",
   "url_en": "https://zoom-out.co.il/zo-ready/en/",
   "dmg": "https://github.com/moshiktzabary-del/zo-mix-downloads/releases/download/zo-ready/ZO-Ready.zip",
-  "sha256": "94d00852cb2f01ad537c3146102bb3dd66f25ffc3617dd9b7cf290c47bdbcfed",
-  "notes": "The app now tells you when a new version is out.",
-  "notes_he": "האפליקציה מודיעה מעכשיו כשיש גרסה חדשה."
+  "sha256": "e5c863442ee371e4f56be753ce16886f316fbd93c646872c457173f7ee8e58f4",
+  "notes": "New wording for supporting the development.",
+  "notes_he": "ניסוח חדש לתמיכה בפיתוח."
 }
