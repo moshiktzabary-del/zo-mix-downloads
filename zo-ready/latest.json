@@ -1,9 +1,9 @@
 {
-  "version": "1.2.2",
+  "version": "1.2.3",
   "url": "https://zoom-out.co.il/zo-ready/",
   "url_en": "https://zoom-out.co.il/zo-ready/en/",
   "dmg": "https://github.com/moshiktzabary-del/zo-mix-downloads/releases/download/zo-ready/ZO-Ready.zip",
-  "sha256": "e5c863442ee371e4f56be753ce16886f316fbd93c646872c457173f7ee8e58f4",
-  "notes": "New wording for supporting the development.",
-  "notes_he": "ניסוח חדש לתמיכה בפיתוח."
+  "sha256": "34e0ee809e9b3a46390a6289f6a7424752506dcb39ab68b1f9d860e48f7c10ba",
+  "notes": "Resolume Avenue is protected as show software.",
+  "notes_he": "Resolume Avenue מוגן כתוכנת הופעה."
 }
